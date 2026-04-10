@@ -1,0 +1,5 @@
+{
+  "name": "LLM 3D Visualizer",
+  "description": "Interactive 3D visualization of Large Language Model architecture, focusing on batching and tensor calculations step-by-step.",
+  "requestFramePermissions": []
+}
